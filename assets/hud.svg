@@ -211,8 +211,8 @@
   <g class="r" style="--d:0.65s">
     <rect x="44" y="1216" width="912" height="96" rx="18" fill="url(#pvSoft)" stroke="url(#pv)" stroke-opacity="0.4" stroke-width="1.2"/>
     <text x="500" y="1250" text-anchor="middle" fill="#f9a8d4" font-family="'JetBrains Mono','SF Mono',ui-monospace,monospace" font-size="12.5" font-weight="700" letter-spacing="2">// CONNECT_WITH_ME</text>
-    <text x="500" y="1282" text-anchor="middle" fill="#f8fafc" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="15" font-weight="600">
-      LinkedIn   ·   cvio-2sc.pages.dev   ·   Barcelona, Spain (CET)
+    <text x="500" y="1282" text-anchor="middle" fill="#f8fafc" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600">
+      LinkedIn: linkedin.com/in/fiorenzo-carino-a4a9891a9   ·   fiorenzo9845@gmail.com
     </text>
   </g>
 </svg>
