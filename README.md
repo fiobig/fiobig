@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hud-v2.svg" alt="FIO_RE - Full-Stack Software Engineer" width="100%">
+<img src="assets/hud-v3.svg" alt="FIO_RE - Full-Stack Software Engineer" width="100%">
 
 <br/>
 
