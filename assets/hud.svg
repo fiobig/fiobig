@@ -1,0 +1,218 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1360" viewBox="0 0 1000 1360" role="img" aria-label="Fiorenzo Carino - Full-Stack Software Engineer HUD Profile">
+  <style>
+    .r{opacity:0;animation:up .75s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:var(--d,0s)}
+    @keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+    .bk{animation:bk 1.05s steps(1) infinite}
+    @keyframes bk{50%{opacity:0}}
+    .pulse{animation:pulse 2.2s ease-in-out infinite}
+    @keyframes pulse{0%,100%{opacity:.35;transform:scale(.95)}50%{opacity:1;transform:scale(1.08)}}
+    .d1{animation:d1 18s ease-in-out infinite alternate}
+    @keyframes d1{to{transform:translate(75px,50px)}}
+    .d2{animation:d2 22s ease-in-out infinite alternate}
+    @keyframes d2{to{transform:translate(-85px,65px)}}
+    .scan{animation:scan 7.5s linear infinite}
+    @keyframes scan{from{transform:translateY(-140px)}to{transform:translateY(1400px)}}
+    .cap{opacity:0;animation:cap 12s ease-in-out infinite;animation-delay:var(--d,0s)}
+    @keyframes cap{0%{opacity:0}4%,28%{opacity:1}33%,100%{opacity:0}}
+    .mq{animation:mq var(--t,34s) linear infinite}
+    .mqr{animation:mq var(--t,38s) linear infinite reverse}
+    @keyframes mq{from{transform:translateX(0)}to{transform:translateX(var(--sw))}}
+    @media (prefers-reduced-motion:reduce){
+      *{animation:none!important;opacity:1!important}
+      .cap:not(.c0){display:none}
+    }
+  </style>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090611"/>
+      <stop offset="50%" stop-color="#11091d"/>
+      <stop offset="100%" stop-color="#0b0714"/>
+    </linearGradient>
+
+    <linearGradient id="pv" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f472b6"/>
+      <stop offset="50%" stop-color="#e879f9"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+
+    <linearGradient id="pvSoft" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ec4899" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0.08"/>
+    </linearGradient>
+
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.065"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.02"/>
+    </linearGradient>
+
+    <linearGradient id="pillBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#221338" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#150b24" stop-opacity="0.92"/>
+    </linearGradient>
+
+    <linearGradient id="scanGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#e879f9" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="orbPink" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ec4899" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orbViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#e879f9" fill-opacity="0.11"/>
+    </pattern>
+
+    <clipPath id="frameClip">
+      <rect x="16" y="16" width="968" height="1328" rx="24"/>
+    </clipPath>
+
+    <clipPath id="marqueeClip">
+      <rect x="44" y="1020" width="912" height="150" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer Canvas -->
+  <rect width="1000" height="1360" rx="28" fill="url(#bg)"/>
+
+  <!-- Clipped Background Effects -->
+  <g clip-path="url(#frameClip)">
+    <rect x="16" y="16" width="968" height="1328" fill="url(#grid)"/>
+    <circle class="d1" cx="210" cy="190" r="280" fill="url(#orbPink)"/>
+    <circle class="d2" cx="800" cy="480" r="320" fill="url(#orbViolet)"/>
+    <circle class="d1" cx="320" cy="1080" r="260" fill="url(#orbViolet)"/>
+    <rect class="scan" x="16" y="0" width="968" height="110" fill="url(#scanGrad)"/>
+  </g>
+
+  <!-- HUD Outer Border & Corner Brackets -->
+  <rect x="16.75" y="16.75" width="966.5" height="1326.5" rx="24" fill="none" stroke="url(#pv)" stroke-opacity="0.32" stroke-width="1.5"/>
+  <path d="M16 56 V32 Q16 16 32 16 H56" fill="none" stroke="#f472b6" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M944 16 H968 Q984 16 984 32 V56" fill="none" stroke="#a855f7" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M16 1304 V1328 Q16 1344 32 1344 H56" fill="none" stroke="#a855f7" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M944 1344 H968 Q984 1344 984 1328 V1304" fill="none" stroke="#f472b6" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- TOP STATUS BAR -->
+  <g class="r" style="--d:0.05s">
+    <rect x="44" y="42" width="912" height="40" rx="12" fill="url(#glass)" stroke="#e879f9" stroke-opacity="0.22"/>
+    <circle class="pulse" cx="68" cy="62" r="5" fill="#f472b6"/>
+    <text x="84" y="67" fill="#f5d0fe" font-family="'JetBrains Mono','SF Mono',ui-monospace,monospace" font-size="12" font-weight="600" letter-spacing="1.4">SYS.ONLINE // BARCELONA · CET</text>
+    <text x="936" y="67" text-anchor="end" fill="#c4b5fd" font-family="'JetBrains Mono','SF Mono',ui-monospace,monospace" font-size="12" letter-spacing="1.2">FULL-STACK · ~5 YRS EXP</text>
+  </g>
+
+  <!-- HERO SECTION -->
+  <g class="r" style="--d:0.15s">
+    <text x="46" y="148" fill="#f472b6" font-family="'JetBrains Mono','SF Mono',ui-monospace,monospace" font-size="13" font-weight="600" letter-spacing="2.2">DEVELOPER PROFILE // HUD v2.6</text>
+    <text x="44" y="210" fill="#ffffff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="56" font-weight="800" letter-spacing="-1">FIORENZO <tspan fill="url(#pv)">CARINO</tspan></text>
+    <rect x="46" y="226" width="220" height="3.5" rx="1.75" fill="url(#pv)"/>
+
+    <text x="46" y="264" fill="#e9d5ff" font-family="'JetBrains Mono','SF Mono',ui-monospace,monospace" font-size="17" font-weight="500">
+      &gt; Full-Stack Software Engineer · Web, Mobile &amp; Management Apps<tspan class="bk" fill="#f472b6">_</tspan>
+    </text>
+
+    <!-- Rotating Status Captions -->
+    <g font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="15" fill="#cbd5e1">
+      <text class="cap c0" style="--d:0s" x="46" y="298">Building scalable production SaaS &amp; management platforms with Java, Spring Boot &amp; React.</text>
+      <text class="cap" style="--d:4s" x="46" y="298">Crafting responsive web &amp; mobile apps with Angular, TypeScript, Node.js &amp; Flutter.</text>
+      <text class="cap" style="--d:8s" x="46" y="298">Integrating AI/LLM workflows, prompt engineering &amp; CI/CD automation (Docker, Jenkins).</text>
+    </g>
+  </g>
+
+  <!-- TWO-COLUMN PROFILE & EXPERIENCE -->
+  <g class="r" style="--d:0.28s">
+    <!-- Left Card: About -->
+    <rect x="44" y="336" width="444" height="248" rx="18" fill="url(#glass)" stroke="#f472b6" stroke-opacity="0.32" stroke-width="1.2"/>
+    <rect x="44" y="336" width="444" height="40" rx="18" fill="url(#pvSoft)"/>
+    <text x="64" y="361" fill="#f9a8d4" font-family="'JetBrains Mono','SF Mono',ui-monospace,monospace" font-size="12.5" font-weight="700" letter-spacing="1.4">// ABOUT_ME</text>
+
+    <text x="64" y="404" fill="#f8fafc" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14.5" font-weight="600">Passionate about Websites, Apps &amp; Gestionali</text>
+    <text x="64" y="432" fill="#cbd5e1" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="13.5">Italian Full-Stack Engineer based in Barcelona with ~5 years</text>
+    <text x="64" y="454" fill="#cbd5e1" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="13.5">of hands-on experience building enterprise SaaS, REST APIs,</text>
+    <text x="64" y="476" fill="#cbd5e1" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="13.5">and end-to-end management systems.</text>
+
+    <line x1="64" y1="500" x2="468" y2="500" stroke="#e879f9" stroke-opacity="0.18"/>
+    <text x="64" y="528" fill="#d8b4fe" font-family="'JetBrains Mono','SF Mono',ui-monospace,monospace" font-size="12.5">EDU: B.Sc. Computer Science · Univ. of Salerno</text>
+    <text x="64" y="554" fill="#f9a8d4" font-family="'JetBrains Mono','SF Mono',ui-monospace,monospace" font-size="12.5">LANG: Italian (C2) · English (B2) · Spanish (A2/B1)</text>
+  </g>
+
+  <g class="r" style="--d:0.36s">
+    <!-- Right Card: Experience -->
+    <rect x="512" y="336" width="444" height="248" rx="18" fill="url(#glass)" stroke="#a855f7" stroke-opacity="0.35" stroke-width="1.2"/>
+    <rect x="512" y="336" width="444" height="40" rx="18" fill="url(#pvSoft)"/>
+    <text x="532" y="361" fill="#d8b4fe" font-family="'JetBrains Mono','SF Mono',ui-monospace,monospace" font-size="12.5" font-weight="700" letter-spacing="1.4">// EXPERIENCE</text>
+
+    <text x="532" y="404" fill="#ffffff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="15.5" font-weight="700">Full-Stack Software Developer</text>
+    <text x="532" y="426" fill="#f472b6" font-family="'JetBrains Mono','SF Mono',ui-monospace,monospace" font-size="12.5" font-weight="600">I.T. Svil srl · Nov 2021 – Present</text>
+    <text x="532" y="452" fill="#cbd5e1" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="13.5">Consultant on the CCH Tagetik enterprise SaaS platform.</text>
+    <text x="532" y="476" fill="#cbd5e1" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="13.5">• Java, Spring Boot &amp; Node.js REST APIs + Auth</text>
+    <text x="532" y="498" fill="#cbd5e1" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="13.5">• React, Angular &amp; TypeScript reusable UIs</text>
+    <text x="532" y="520" fill="#cbd5e1" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="13.5">• MySQL modeling, JUnit tests, Docker &amp; Jenkins</text>
+    <text x="532" y="542" fill="#cbd5e1" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="13.5">• Agile / Scrum workflows with Jira &amp; Miro</text>
+  </g>
+
+  <!-- FEATURED PROJECTS -->
+  <g class="r" style="--d:0.45s">
+    <text x="46" y="632" fill="#f472b6" font-family="'JetBrains Mono','SF Mono',ui-monospace,monospace" font-size="13" font-weight="700" letter-spacing="1.8">// FEATURED_PROJECTS</text>
+    <line x1="230" y1="627" x2="956" y2="627" stroke="url(#pv)" stroke-opacity="0.25"/>
+
+    <!-- Project 1 -->
+    <rect x="44" y="654" width="290" height="236" rx="18" fill="url(#glass)" stroke="#f472b6" stroke-opacity="0.35" stroke-width="1.2"/>
+    <rect x="64" y="676" width="118" height="24" rx="12" fill="#ec4899" fill-opacity="0.18" stroke="#f472b6" stroke-opacity="0.45"/>
+    <text x="123" y="692" text-anchor="middle" fill="#f9a8d4" font-family="'JetBrains Mono','SF Mono',ui-monospace,monospace" font-size="10.5" font-weight="700">GESTIONALE</text>
+    <text x="64" y="730" fill="#ffffff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="18" font-weight="700">Biflexio Go &amp; Hub</text>
+    <text x="64" y="758" fill="#cbd5e1" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="13">Full-stack gym management</text>
+    <text x="64" y="778" fill="#cbd5e1" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="13">platform split into a member</text>
+    <text x="64" y="798" fill="#cbd5e1" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="13">mobile app &amp; admin hub.</text>
+    <text x="64" y="862" fill="#e879f9" font-family="'JetBrains Mono','SF Mono',ui-monospace,monospace" font-size="11.5">Full-Stack · Mobile · Admin</text>
+
+    <!-- Project 2 -->
+    <rect x="355" y="654" width="290" height="236" rx="18" fill="url(#glass)" stroke="#e879f9" stroke-opacity="0.35" stroke-width="1.2"/>
+    <rect x="375" y="676" width="102" height="24" rx="12" fill="#a855f7" fill-opacity="0.2" stroke="#e879f9" stroke-opacity="0.45"/>
+    <text x="426" y="692" text-anchor="middle" fill="#f0abfc" font-family="'JetBrains Mono','SF Mono',ui-monospace,monospace" font-size="10.5" font-weight="700">AI WEB APP</text>
+    <text x="375" y="730" fill="#ffffff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="18" font-weight="700">Cviò</text>
+    <text x="375" y="758" fill="#cbd5e1" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="13">Multilingual resume builder</text>
+    <text x="375" y="778" fill="#cbd5e1" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="13">with AI-assisted translation</text>
+    <text x="375" y="798" fill="#cbd5e1" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="13">across IT, ES and EN.</text>
+    <text x="375" y="862" fill="#f472b6" font-family="'JetBrains Mono','SF Mono',ui-monospace,monospace" font-size="11.5">cvio-2sc.pages.dev</text>
+
+    <!-- Project 3 -->
+    <rect x="666" y="654" width="290" height="236" rx="18" fill="url(#glass)" stroke="#8b5cf6" stroke-opacity="0.38" stroke-width="1.2"/>
+    <rect x="686" y="676" width="114" height="24" rx="12" fill="#8b5cf6" fill-opacity="0.2" stroke="#a855f7" stroke-opacity="0.5"/>
+    <text x="743" y="692" text-anchor="middle" fill="#d8b4fe" font-family="'JetBrains Mono','SF Mono',ui-monospace,monospace" font-size="10.5" font-weight="700">MULTIPLAYER</text>
+    <text x="686" y="730" fill="#ffffff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="18" font-weight="700">Quadrilario</text>
+    <text x="686" y="758" fill="#cbd5e1" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="13">Multiplayer solitaire-style</text>
+    <text x="686" y="778" fill="#cbd5e1" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="13">card game designed and built</text>
+    <text x="686" y="798" fill="#cbd5e1" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="13">as an independent project.</text>
+    <text x="686" y="862" fill="#c084fc" font-family="'JetBrains Mono','SF Mono',ui-monospace,monospace" font-size="11.5">Game Logic · Real-time</text>
+  </g>
+
+  <!-- TECH STACK MARQUEE -->
+  <g class="r" style="--d:0.55s">
+    <text x="46" y="942" fill="#d8b4fe" font-family="'JetBrains Mono','SF Mono',ui-monospace,monospace" font-size="13" font-weight="700" letter-spacing="1.8">// TECH_STACK &amp; TOOLKIT</text>
+    <line x1="265" y1="937" x2="956" y2="937" stroke="url(#pv)" stroke-opacity="0.25"/>
+
+    <rect x="44" y="968" width="912" height="214" rx="20" fill="url(#glass)" stroke="url(#pv)" stroke-opacity="0.28" stroke-width="1.2"/>
+    <text x="64" y="998" fill="#f9a8d4" font-family="'JetBrains Mono','SF Mono',ui-monospace,monospace" font-size="11.5" letter-spacing="1.2">BACKEND · FRONTEND · MOBILE · AI · DEVOPS</text>
+
+    <g clip-path="url(#marqueeClip)">
+      <g class="mq" style="--sw:-1720px;--t:34s"><g transform="translate(0,1038)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#f472b6" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#f472b6"/><circle cx="24" cy="23" r="8" fill="#f472b6" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">Java</text></g><g transform="translate(172,1038)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#c084fc" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#c084fc"/><circle cx="24" cy="23" r="8" fill="#c084fc" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">Spring Boot</text></g><g transform="translate(344,1038)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#e879f9" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#e879f9"/><circle cx="24" cy="23" r="8" fill="#e879f9" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">Node.js</text></g><g transform="translate(516,1038)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#a855f7" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#a855f7"/><circle cx="24" cy="23" r="8" fill="#a855f7" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">REST APIs</text></g><g transform="translate(688,1038)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#f472b6" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#f472b6"/><circle cx="24" cy="23" r="8" fill="#f472b6" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">MySQL</text></g><g transform="translate(860,1038)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#c084fc" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#c084fc"/><circle cx="24" cy="23" r="8" fill="#c084fc" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">Firebase</text></g><g transform="translate(1032,1038)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#e879f9" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#e879f9"/><circle cx="24" cy="23" r="8" fill="#e879f9" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">Docker</text></g><g transform="translate(1204,1038)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#a855f7" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#a855f7"/><circle cx="24" cy="23" r="8" fill="#a855f7" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">Jenkins</text></g><g transform="translate(1376,1038)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#f472b6" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#f472b6"/><circle cx="24" cy="23" r="8" fill="#f472b6" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">JUnit</text></g><g transform="translate(1548,1038)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#c084fc" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#c084fc"/><circle cx="24" cy="23" r="8" fill="#c084fc" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">AI / LLM</text></g><g transform="translate(1720,1038)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#f472b6" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#f472b6"/><circle cx="24" cy="23" r="8" fill="#f472b6" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">Java</text></g><g transform="translate(1892,1038)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#c084fc" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#c084fc"/><circle cx="24" cy="23" r="8" fill="#c084fc" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">Spring Boot</text></g><g transform="translate(2064,1038)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#e879f9" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#e879f9"/><circle cx="24" cy="23" r="8" fill="#e879f9" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">Node.js</text></g><g transform="translate(2236,1038)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#a855f7" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#a855f7"/><circle cx="24" cy="23" r="8" fill="#a855f7" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">REST APIs</text></g><g transform="translate(2408,1038)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#f472b6" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#f472b6"/><circle cx="24" cy="23" r="8" fill="#f472b6" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">MySQL</text></g><g transform="translate(2580,1038)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#c084fc" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#c084fc"/><circle cx="24" cy="23" r="8" fill="#c084fc" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">Firebase</text></g><g transform="translate(2752,1038)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#e879f9" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#e879f9"/><circle cx="24" cy="23" r="8" fill="#e879f9" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">Docker</text></g><g transform="translate(2924,1038)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#a855f7" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#a855f7"/><circle cx="24" cy="23" r="8" fill="#a855f7" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">Jenkins</text></g><g transform="translate(3096,1038)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#f472b6" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#f472b6"/><circle cx="24" cy="23" r="8" fill="#f472b6" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">JUnit</text></g><g transform="translate(3268,1038)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#c084fc" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#c084fc"/><circle cx="24" cy="23" r="8" fill="#c084fc" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">AI / LLM</text></g></g>
+      <g class="mqr" style="--sw:-1720px;--t:38s"><g transform="translate(0,1104)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#c084fc" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#c084fc"/><circle cx="24" cy="23" r="8" fill="#c084fc" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">React</text></g><g transform="translate(172,1104)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#f472b6" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#f472b6"/><circle cx="24" cy="23" r="8" fill="#f472b6" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">Angular</text></g><g transform="translate(344,1104)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#a855f7" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#a855f7"/><circle cx="24" cy="23" r="8" fill="#a855f7" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">TypeScript</text></g><g transform="translate(516,1104)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#e879f9" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#e879f9"/><circle cx="24" cy="23" r="8" fill="#e879f9" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">JavaScript</text></g><g transform="translate(688,1104)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#c084fc" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#c084fc"/><circle cx="24" cy="23" r="8" fill="#c084fc" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">HTML &amp; CSS</text></g><g transform="translate(860,1104)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#f472b6" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#f472b6"/><circle cx="24" cy="23" r="8" fill="#f472b6" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">Flutter</text></g><g transform="translate(1032,1104)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#a855f7" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#a855f7"/><circle cx="24" cy="23" r="8" fill="#a855f7" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">Dart</text></g><g transform="translate(1204,1104)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#e879f9" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#e879f9"/><circle cx="24" cy="23" r="8" fill="#e879f9" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">Agile / Scrum</text></g><g transform="translate(1376,1104)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#c084fc" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#c084fc"/><circle cx="24" cy="23" r="8" fill="#c084fc" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">Jira &amp; Miro</text></g><g transform="translate(1548,1104)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#f472b6" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#f472b6"/><circle cx="24" cy="23" r="8" fill="#f472b6" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">Git</text></g><g transform="translate(1720,1104)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#c084fc" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#c084fc"/><circle cx="24" cy="23" r="8" fill="#c084fc" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">React</text></g><g transform="translate(1892,1104)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#f472b6" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#f472b6"/><circle cx="24" cy="23" r="8" fill="#f472b6" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">Angular</text></g><g transform="translate(2064,1104)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#a855f7" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#a855f7"/><circle cx="24" cy="23" r="8" fill="#a855f7" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">TypeScript</text></g><g transform="translate(2236,1104)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#e879f9" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#e879f9"/><circle cx="24" cy="23" r="8" fill="#e879f9" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">JavaScript</text></g><g transform="translate(2408,1104)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#c084fc" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#c084fc"/><circle cx="24" cy="23" r="8" fill="#c084fc" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">HTML &amp; CSS</text></g><g transform="translate(2580,1104)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#f472b6" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#f472b6"/><circle cx="24" cy="23" r="8" fill="#f472b6" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">Flutter</text></g><g transform="translate(2752,1104)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#a855f7" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#a855f7"/><circle cx="24" cy="23" r="8" fill="#a855f7" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">Dart</text></g><g transform="translate(2924,1104)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#e879f9" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#e879f9"/><circle cx="24" cy="23" r="8" fill="#e879f9" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">Agile / Scrum</text></g><g transform="translate(3096,1104)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#c084fc" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#c084fc"/><circle cx="24" cy="23" r="8" fill="#c084fc" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">Jira &amp; Miro</text></g><g transform="translate(3268,1104)"><rect width="156" height="46" rx="23" fill="url(#pillBg)"/><rect x="0.6" y="0.6" width="154.8" height="44.8" rx="22.4" fill="none" stroke="#f472b6" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="24" cy="23" r="5" fill="#f472b6"/><circle cx="24" cy="23" r="8" fill="#f472b6" fill-opacity="0.22"/><text x="42" y="28" fill="#f5ebff" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0.3">Git</text></g></g>
+    </g>
+  </g>
+
+  <!-- CONNECT FOOTER HUD -->
+  <g class="r" style="--d:0.65s">
+    <rect x="44" y="1216" width="912" height="96" rx="18" fill="url(#pvSoft)" stroke="url(#pv)" stroke-opacity="0.4" stroke-width="1.2"/>
+    <text x="500" y="1250" text-anchor="middle" fill="#f9a8d4" font-family="'JetBrains Mono','SF Mono',ui-monospace,monospace" font-size="12.5" font-weight="700" letter-spacing="2">// CONNECT_WITH_ME</text>
+    <text x="500" y="1282" text-anchor="middle" fill="#f8fafc" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="15" font-weight="600">
+      IG: @fio_re__   ·   LinkedIn: Fiorenzo Carino   ·   fiorenzo9845@gmail.com
+    </text>
+  </g>
+</svg>
